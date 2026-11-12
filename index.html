@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Student Management | SMS AI</title>
-<meta name="theme-color" content="#1A73E8">
+<meta name="theme-color" content="#1260DA">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Material You student management portal with local student record management and an assistant.">
 <link rel="manifest" href="manifest.json">
@@ -15,7 +15,7 @@
 <style>
     :root {
         /* Material You Light Theme */
-        --primary: #1A73E8;
+        --primary: #1260DA;
         --on-primary: #FFFFFF;
         --primary-container: #E8F0FE;
         --on-primary-container: #174EA6;
@@ -626,10 +626,10 @@ tbody tr:hover .avatar { transform: scale(1.04); }
 
 
 
-/* Google Blue refresh: sharper geometry, clearer hierarchy, and AMOLED surfaces. */
+/* Blue refresh: sharper geometry, clearer hierarchy, and AMOLED surfaces. */
 :root {
     color-scheme: light;
-    --primary: #1A73E8;
+    --primary: #1260DA;
     --on-primary: #FFFFFF;
     --primary-container: #E8F0FE;
     --on-primary-container: #174EA6;
@@ -1019,7 +1019,7 @@ body.sheet-open { overflow:hidden; }
         <div class="palette-controls" aria-label="Material You colour themes">
             <p class="drawer-section-label">Material You colour</p>
             <div class="palette-swatches" role="group" aria-label="Choose an accent colour">
-                <button type="button" class="palette-swatch" data-palette="blue" aria-label="Google Blue" title="Google Blue" style="--swatch:#1A73E8"></button>
+                <button type="button" class="palette-swatch" data-palette="blue" aria-label="Blue" title="Blue" style="--swatch:#1260DA"></button>
                 <button type="button" class="palette-swatch" data-palette="teal" aria-label="Teal" title="Teal" style="--swatch:#008577"></button>
                 <button type="button" class="palette-swatch" data-palette="violet" aria-label="Violet" title="Violet" style="--swatch:#6750A4"></button>
                 <button type="button" class="palette-swatch" data-palette="green" aria-label="Green" title="Green" style="--swatch:#386A20"></button>
@@ -1168,7 +1168,7 @@ body.sheet-open { overflow:hidden; }
 const STORAGE_KEY = 'sms_students';
 const THEME_STORAGE_KEY = 'sms_theme_mode';
 const PALETTE_STORAGE_KEY = 'sms_material_palette';
-const MATERIAL_PALETTES = { blue:{light:'#1A73E8',dark:'#8AB4F8',label:'Google Blue'}, teal:{light:'#008577',dark:'#80CBC4',label:'Teal'}, violet:{light:'#6750A4',dark:'#D0BCFF',label:'Violet'}, green:{light:'#386A20',dark:'#A8D99A',label:'Green'}, rose:{light:'#B32663',dark:'#FFB1C8',label:'Rose'}, amber:{light:'#795900',dark:'#E9C46A',label:'Amber'} };
+const MATERIAL_PALETTES = { blue:{light:'#1260DA',dark:'#8AB4F8',label:'Blue'}, teal:{light:'#008577',dark:'#80CBC4',label:'Teal'}, violet:{light:'#6750A4',dark:'#D0BCFF',label:'Violet'}, green:{light:'#386A20',dark:'#A8D99A',label:'Green'}, rose:{light:'#B32663',dark:'#FFB1C8',label:'Rose'}, amber:{light:'#795900',dark:'#E9C46A',label:'Amber'} };
 const DEFAULT_AVATAR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23625B71'%3E%3Cpath d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/%3E%3C/svg%3E";
 const branchOptions = Array.from(document.querySelectorAll('#branch option')).filter(option => option.value);
 let students = loadStudents();
